@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Helvetica;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+#main-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#main-container h1 {
+    font-size: 60px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+#buttons-container {
+    display: flex;
+    gap: 40px;
+}
+
+#buttons-container a {
+    padding: 20px 40px;
+    border: 3px solid black;
+    font-size: 24px;
+    font-weight: 700;
+    border-radius: 20px;
+    text-transform: uppercase;
+    transition: .4s;
+}
+
+#buttons-container a:hover {
+    background-color: black;
+    color: white;
+}

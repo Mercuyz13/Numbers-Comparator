@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2 Números</title>
+    <link rel="stylesheet" href="css/modo1.css">
+</head>
+<body>
+    <a href="index.html"><img src="img/61972 (1).png" alt="Home"></a>
+    <div id="main-container">
+        <h1>Comparador de 2 Números</h1>
+        <div id="input-container">
+            <input type="number" id="num1" placeholder="Primeiro Número">
+            <input type="number" id="num2" placeholder="Segundo Número">
+            <button id="compare-button" onclick="Compare()">Comparar</button>
+        </div>
+        <div id="result-container">
+            <p id="maior"></p>
+            <p id="menor"></p>
+            <p id="iguais"></p>
+        </div>
+    </div>
+    <script>
+        function Compare() {
+            const num1 = parseFloat(document.getElementById('num1').value);
+            const num2 = parseFloat(document.getElementById('num2').value);
+            let maior = document.getElementById('maior');
+            let menor = document.getElementById('menor');
+            let iguais = document.getElementById('iguais');
+
+            if (isNaN(num1) || isNaN(num2)) {
+                maior.innerText = 'Por favor, insira dois números válidos.';
+                menor.innerText = '';
+                iguais.innerText = '';  
+            } else if (num1 > num2) {
+                maior.innerText = `Maior: ${num1}`;
+                menor.innerText = `Menor: ${num2}`;
+                iguais.innerText = 'Os números são diferentes.';
+            } else if (num1 < num2) {
+                maior.innerText = `Maior: ${num2}`;
+                menor.innerText = `Menor: ${num1}`;
+                iguais.innerText = 'Os números são diferentes.';
+            } else {
+                iguais.innerText = 'Os números são iguais.';
+            }
+        }
+    </script>
+</body>
+</html>
